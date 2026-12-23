@@ -1,8 +1,5 @@
-# 𝗛𝗘𝗟𝗟𝗢 !
+# haii !
 <img width="708" height="215" alt="◟ ͜ ◞ ི pfp + banner set 𓈒 (1)" src="https://github.com/user-attachments/assets/7589c01b-18e4-4e33-ba3b-be6ca3ae4310" />
-
-
-Welcome to my page! Feel free to check out my strawpage if you want to, but other than that, here's a few things off my GitHub alone if you're too lazy to open the strawpage link.
 
 ---
 
