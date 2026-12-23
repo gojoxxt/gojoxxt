@@ -9,6 +9,7 @@
 
 Friendly, respectful people! Multi-fandoms are welcome. Shipping is fine with me, but I’d rather avoid huge age gaps and heavy topics.
 
+i'm super okay with ships in jjk teehee,, as long as they're between two adults/ minor x minor i love rarepair ships!!11
 ## 𝔻ℕ𝕀
 
 Gojo x Yuji shippers, incest shippers, proshippers / darkshippers, and anyone who ships minors with adults.
