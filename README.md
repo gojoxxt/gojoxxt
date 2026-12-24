@@ -1,7 +1,7 @@
 # haii !
 <img width="708" height="215" alt="◟ ͜ ◞ ི pfp + banner set 𓈒 (1)" src="https://github.com/user-attachments/assets/7589c01b-18e4-4e33-ba3b-be6ca3ae4310" />
 
-# 「 𝕥𝕒𝕚𝕚 」 ‿‿‿ 𝕁𝕁𝕂
+# 「 𝕥𝕒𝕚𝕚,, 16f」 ‿‿‿ 𝕁𝕁𝕂
 
 𝕔+𝕙 𝕠𝕜𝕒𝕪 • 𝕚𝕟𝕥𝕤 𝕨𝕖𝕝𝕔𝕠𝕞𝕖
 
